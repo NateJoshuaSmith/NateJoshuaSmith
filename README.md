@@ -7,11 +7,11 @@ Interested in aerospace, defense tech, and AI tooling.
 ## Projects
 - **[ChargeWatch](https://github.com/NateJoshuaSmith/ChargeWatch)**: subscription tracker REST API (TypeScript, Node.js, PostgreSQL, Docker, GitHub Actions CI)
 - **[Streetline](https://github.com/NateJoshuaSmith/Streetline)**: iOS app for finding and sharing skate spots (Swift, SwiftUI, Firebase)
-- **Total War LLM General**: Claude commands the enemy army in Napoleon: Total War in real time (Claude API, structured JSON)
+- **[Total War LLM General](https://github.com/NateJoshuaSmith/total-war-llm-general)**: Claude commands the enemy army in Napoleon: Total War in real time (Python, Lua, Claude API)
 - **[World DB Economic Extension](https://github.com/NateJoshuaSmith/database-design)**: team database project with analytical SQL (MySQL)
 
 ## Tech
-Python · C++ · Java · TypeScript · Swift · SQL · React · Node.js · PostgreSQL · Docker · Linux
+Python · C++ · Java · TypeScript · Swift · SQL · Lua · React · Node.js · PostgreSQL · Docker · Linux
 
 ## Currently
 - Learning AWS
