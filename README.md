@@ -1,7 +1,8 @@
-# Hi, I'm Nathan 
+# Hi, I'm Nathan 👋
 
 Computer Science student at Cal State Fullerton (graduating Dec 2027), based in Orange County, CA.
 I build backend services, iOS apps, and tools that use AI.
+Interested in aerospace, defense tech, and AI tooling.
 
 ## Projects
 - **[ChargeWatch](https://github.com/NateJoshuaSmith/ChargeWatch)**: subscription tracker REST API (TypeScript, Node.js, PostgreSQL, Docker, GitHub Actions CI)
@@ -16,4 +17,4 @@ Python · C++ · Java · TypeScript · Swift · SQL · React · Node.js · Postg
 - Learning AWS
 - Looking for Summer 2027 software engineering and data internships
 
-📫 [LinkedIn](https://linkedin.com/in/nathanjoshuasmith) · natejsmith54@gmail.com
+🌐 [Portfolio](https://natejoshuasmith.github.io/) · [LinkedIn](https://linkedin.com/in/nathanjoshuasmith) · natejsmith54@gmail.com
