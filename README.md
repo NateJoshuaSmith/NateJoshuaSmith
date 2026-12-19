@@ -1,4 +1,4 @@
-# Hi, I'm Nathan 👋
+# Hi, I'm Nathan 
 
 Computer Science student at Cal State Fullerton (graduating Dec 2027), based in Orange County, CA.
 I build backend services, iOS apps, and tools that use AI.
